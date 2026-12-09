@@ -40,7 +40,7 @@ I design and run infrastructure that works in the real world, including places w
 
 | Project | What it is |
 |---|---|
-| 🏢 **HRMS** | Laravel API, web dashboard and Flutter app for HR and attendance |
+| 🏢 **HRMS** | REST API, web dashboard and Flutter app for HR and attendance |
 | 💰 **Fortress** | A Flutter financial co-pilot that logs debts and spending through conversational AI |
 | 🧠 **LifeOS** | An Android-first life-management app with voice capture and mobile-money parsing |
 | 📰 **OpenClaw** | An autonomous AI news-analyst bot for East African journalism |
@@ -67,8 +67,6 @@ I design and run infrastructure that works in the real world, including places w
 **Development**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
