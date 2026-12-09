@@ -89,6 +89,7 @@ I design and run infrastructure that works in the real world, including places w
   <img src="./profile-summary-card-output/radical/3-stats.svg" height="180" alt="GitHub stats"/>
   <img src="./profile-summary-card-output/radical/1-repos-per-language.svg" height="180" alt="Repos per language"/>
   <img src="./profile-summary-card-output/radical/2-most-commit-language.svg" height="180" alt="Most commit language"/>
+  <img src="./profile-summary-card-output/radical/4-productive-time.svg" height="180" alt="Productive time"/>
 </p>
 
 <p align="center">
